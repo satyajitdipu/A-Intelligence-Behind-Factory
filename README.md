@@ -301,4 +301,4 @@ brochure PDF, and screenshots of the working platform. The source code is not
 published here.
 
 📧 **If you want the code, contact me at
-[satyajitsahoo029@gmail.com](mailto:satyajitsahoo029@gmail.com).**
+[satyajits101@gmail.com](mailto:satyajits101@gmail.com).**
