@@ -1,6 +1,6 @@
 # Iron Man Tool — UEOS Platform
 
-### AVINASH AI — The Intelligence Behind Every Factory
+### IRONMAN AI — The Intelligence Behind Every Factory
 
 An enterprise operating system for steel manufacturers. Iron Man Tool brings
 plant operations, business functions and AI analysis together in one platform,
